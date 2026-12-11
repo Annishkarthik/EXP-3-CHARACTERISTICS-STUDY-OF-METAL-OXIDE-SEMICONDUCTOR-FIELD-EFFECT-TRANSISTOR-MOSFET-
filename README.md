@@ -1,12 +1,15 @@
 # EXP-3-CHARACTERISTICS-STUDY-OF-METAL-OXIDE-SEMICONDUCTOR-FIELD-EFFECT-TRANSISTOR-MOSFET-
+
 1. AIM
 To simulate the drain and transfer characteristics of a MOSFET using LTspice software and to determine its drain resistance and transconductance.
+
 2. APPARATUS / SOFTWARE REQUIRED
 •	PC/Laptop
 •	LTspice simulation software
 •	MOSFET device/model
 •	DC voltage sources
 •	Voltage/current probes
+
 3. THEORY
 3.1 Transfer Characteristics
 In MOSFET applications, the input signal is the gate-to-source voltage VGS and the output is the drain current ID. The ability of a MOSFET to amplify the signal is given by the output/input ratio called transconductance.
@@ -28,6 +31,7 @@ A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is va
 [Insert LTspice Transfer Characteristics Circuit Diagram Here]
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
 [Insert LTspice Drain Characteristics Circuit Diagram Here]
+
 5. PROCEDURE
 A. Transfer Characteristics
 4.	Connect the MOSFET circuit as per the circuit diagram in LTspice.
@@ -46,46 +50,18 @@ B. Drain Characteristics
 16.	Observe and plot the relationship between ID and VDS for different values of VGS.
 17.	Identify the cut-off, linear and saturation regions.
 18.	Determine the drain resistance rd from the slope of the drain characteristic.
-6. OBSERVATION
-A. Transfer Characteristics
-S. No.	VGS (V)	VDS (V)	ID (mA)
-1			
-2			
-3			
-4			
-5			
-6			
-7			
-8			
-Graph: Plot ID vs. VGS for constant VDS.
-B. Drain Characteristics
-S. No.	VDS (V)	VGS (V)	ID (mA)
-1			
-2			
-3			
-4			
-5			
-6			
-7			
-8			
-Repeat the observation for different constant values of VGS.
+
+
+
+Graph:
+
+<img width="435" height="247" alt="image" src="https://github.com/user-attachments/assets/4e92f76e-740e-4357-925b-47112f3ce22b" />
+
 Simulation Results
 
- ID vs. VDS for different values of VGS.
-
-
-
-8. CALCULATIONS
-Transconductance:
-gm = ΔID / ΔVGS
-Therefore,  gm = __________________ S
-Drain Resistance:
-rd = ΔVDS / ΔID
-Therefore,  rd = __________________ Ω
 9. RESULT
 Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
-gm = __________________ S
-rd = __________________ Ω
+
 10. PRECAUTIONS
 •	Check the MOSFET terminal connections before starting the simulation.
 •	Use appropriate voltage sweep limits.
